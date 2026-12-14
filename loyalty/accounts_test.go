@@ -4,7 +4,7 @@ package loyalty
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersAccumulateLoyaltyPointsRequest(t *testing.T) {
 
 	t.Run("SetAccumulatePoints", func(t *testing.T) {
 		obj := &AccumulateLoyaltyPointsRequest{}
-		var fernTestValueAccumulatePoints *v5.LoyaltyEventAccumulatePoints
+		var fernTestValueAccumulatePoints *v6.LoyaltyEventAccumulatePoints
 		obj.SetAccumulatePoints(fernTestValueAccumulatePoints)
 		assert.Equal(t, fernTestValueAccumulatePoints, obj.AccumulatePoints)
 		assert.NotNil(t, obj.explicitFields)
@@ -81,7 +81,7 @@ func TestSettersMarkExplicitAccumulateLoyaltyPointsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &AccumulateLoyaltyPointsRequest{}
-		var fernTestValueAccumulatePoints *v5.LoyaltyEventAccumulatePoints
+		var fernTestValueAccumulatePoints *v6.LoyaltyEventAccumulatePoints
 
 		// Act
 		obj.SetAccumulatePoints(fernTestValueAccumulatePoints)
@@ -191,7 +191,7 @@ func TestSettersAdjustLoyaltyPointsRequest(t *testing.T) {
 
 	t.Run("SetAdjustPoints", func(t *testing.T) {
 		obj := &AdjustLoyaltyPointsRequest{}
-		var fernTestValueAdjustPoints *v5.LoyaltyEventAdjustPoints
+		var fernTestValueAdjustPoints *v6.LoyaltyEventAdjustPoints
 		obj.SetAdjustPoints(fernTestValueAdjustPoints)
 		assert.Equal(t, fernTestValueAdjustPoints, obj.AdjustPoints)
 		assert.NotNil(t, obj.explicitFields)
@@ -274,7 +274,7 @@ func TestSettersMarkExplicitAdjustLoyaltyPointsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &AdjustLoyaltyPointsRequest{}
-		var fernTestValueAdjustPoints *v5.LoyaltyEventAdjustPoints
+		var fernTestValueAdjustPoints *v6.LoyaltyEventAdjustPoints
 
 		// Act
 		obj.SetAdjustPoints(fernTestValueAdjustPoints)
@@ -337,7 +337,7 @@ func TestSettersMarkExplicitAdjustLoyaltyPointsRequest(t *testing.T) {
 func TestSettersCreateLoyaltyAccountRequest(t *testing.T) {
 	t.Run("SetLoyaltyAccount", func(t *testing.T) {
 		obj := &CreateLoyaltyAccountRequest{}
-		var fernTestValueLoyaltyAccount *v5.LoyaltyAccount
+		var fernTestValueLoyaltyAccount *v6.LoyaltyAccount
 		obj.SetLoyaltyAccount(fernTestValueLoyaltyAccount)
 		assert.Equal(t, fernTestValueLoyaltyAccount, obj.LoyaltyAccount)
 		assert.NotNil(t, obj.explicitFields)
@@ -358,7 +358,7 @@ func TestSettersMarkExplicitCreateLoyaltyAccountRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateLoyaltyAccountRequest{}
-		var fernTestValueLoyaltyAccount *v5.LoyaltyAccount
+		var fernTestValueLoyaltyAccount *v6.LoyaltyAccount
 
 		// Act
 		obj.SetLoyaltyAccount(fernTestValueLoyaltyAccount)
@@ -466,7 +466,7 @@ func TestSettersMarkExplicitGetAccountsRequest(t *testing.T) {
 func TestSettersSearchLoyaltyAccountsRequest(t *testing.T) {
 	t.Run("SetQuery", func(t *testing.T) {
 		obj := &SearchLoyaltyAccountsRequest{}
-		var fernTestValueQuery *v5.SearchLoyaltyAccountsRequestLoyaltyAccountQuery
+		var fernTestValueQuery *v6.SearchLoyaltyAccountsRequestLoyaltyAccountQuery
 		obj.SetQuery(fernTestValueQuery)
 		assert.Equal(t, fernTestValueQuery, obj.Query)
 		assert.NotNil(t, obj.explicitFields)
@@ -495,7 +495,7 @@ func TestSettersMarkExplicitSearchLoyaltyAccountsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &SearchLoyaltyAccountsRequest{}
-		var fernTestValueQuery *v5.SearchLoyaltyAccountsRequestLoyaltyAccountQuery
+		var fernTestValueQuery *v6.SearchLoyaltyAccountsRequestLoyaltyAccountQuery
 
 		// Act
 		obj.SetQuery(fernTestValueQuery)

@@ -11,10 +11,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	square "github.com/square/square-go-sdk/v5"
-	client "github.com/square/square-go-sdk/v5/client"
-	option "github.com/square/square-go-sdk/v5/option"
-	reporting "github.com/square/square-go-sdk/v5/reporting"
+	square "github.com/square/square-go-sdk/v6"
+	client "github.com/square/square-go-sdk/v6/client"
+	option "github.com/square/square-go-sdk/v6/option"
+	reporting "github.com/square/square-go-sdk/v6/reporting"
 )
 
 // Reporting API live integration tests.

@@ -28,7 +28,7 @@ jobs:
         uses: actions/setup-go@v4.3.0
 
       - name: Lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v9
         with:
           version: v2.10.1
   test:

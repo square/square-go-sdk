@@ -4,7 +4,7 @@ package labor
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersCreateBreakTypeRequest(t *testing.T) {
 
 	t.Run("SetBreakType", func(t *testing.T) {
 		obj := &CreateBreakTypeRequest{}
-		var fernTestValueBreakType *v5.BreakType
+		var fernTestValueBreakType *v6.BreakType
 		obj.SetBreakType(fernTestValueBreakType)
 		assert.Equal(t, fernTestValueBreakType, obj.BreakType)
 		assert.NotNil(t, obj.explicitFields)
@@ -65,7 +65,7 @@ func TestSettersMarkExplicitCreateBreakTypeRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateBreakTypeRequest{}
-		var fernTestValueBreakType *v5.BreakType
+		var fernTestValueBreakType *v6.BreakType
 
 		// Act
 		obj.SetBreakType(fernTestValueBreakType)
@@ -318,7 +318,7 @@ func TestSettersUpdateBreakTypeRequest(t *testing.T) {
 
 	t.Run("SetBreakType", func(t *testing.T) {
 		obj := &UpdateBreakTypeRequest{}
-		var fernTestValueBreakType *v5.BreakType
+		var fernTestValueBreakType *v6.BreakType
 		obj.SetBreakType(fernTestValueBreakType)
 		assert.Equal(t, fernTestValueBreakType, obj.BreakType)
 		assert.NotNil(t, obj.explicitFields)
@@ -362,7 +362,7 @@ func TestSettersMarkExplicitUpdateBreakTypeRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdateBreakTypeRequest{}
-		var fernTestValueBreakType *v5.BreakType
+		var fernTestValueBreakType *v6.BreakType
 
 		// Act
 		obj.SetBreakType(fernTestValueBreakType)

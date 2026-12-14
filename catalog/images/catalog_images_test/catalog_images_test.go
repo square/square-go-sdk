@@ -11,9 +11,9 @@ import (
 	strings "strings"
 	testing "testing"
 
-	catalog "github.com/square/square-go-sdk/v5/catalog"
-	client "github.com/square/square-go-sdk/v5/client"
-	option "github.com/square/square-go-sdk/v5/option"
+	catalog "github.com/square/square-go-sdk/v6/catalog"
+	client "github.com/square/square-go-sdk/v6/client"
+	option "github.com/square/square-go-sdk/v6/option"
 	require "github.com/stretchr/testify/require"
 )
 

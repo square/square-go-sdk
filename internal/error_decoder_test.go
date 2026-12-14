@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/square/square-go-sdk/v5/core"
+	"github.com/square/square-go-sdk/v6/core"
 	"github.com/stretchr/testify/assert"
 )
 

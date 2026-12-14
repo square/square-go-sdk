@@ -4,7 +4,7 @@ package devices
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersCreateDeviceCodeRequest(t *testing.T) {
 
 	t.Run("SetDeviceCode", func(t *testing.T) {
 		obj := &CreateDeviceCodeRequest{}
-		var fernTestValueDeviceCode *v5.DeviceCode
+		var fernTestValueDeviceCode *v6.DeviceCode
 		obj.SetDeviceCode(fernTestValueDeviceCode)
 		assert.Equal(t, fernTestValueDeviceCode, obj.DeviceCode)
 		assert.NotNil(t, obj.explicitFields)
@@ -65,7 +65,7 @@ func TestSettersMarkExplicitCreateDeviceCodeRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateDeviceCodeRequest{}
-		var fernTestValueDeviceCode *v5.DeviceCode
+		var fernTestValueDeviceCode *v6.DeviceCode
 
 		// Act
 		obj.SetDeviceCode(fernTestValueDeviceCode)
@@ -158,7 +158,7 @@ func TestSettersListCodesRequest(t *testing.T) {
 
 	t.Run("SetProductType", func(t *testing.T) {
 		obj := &ListCodesRequest{}
-		var fernTestValueProductType *v5.ProductType
+		var fernTestValueProductType *v6.ProductType
 		obj.SetProductType(fernTestValueProductType)
 		assert.Equal(t, fernTestValueProductType, obj.ProductType)
 		assert.NotNil(t, obj.explicitFields)
@@ -166,7 +166,7 @@ func TestSettersListCodesRequest(t *testing.T) {
 
 	t.Run("SetStatus", func(t *testing.T) {
 		obj := &ListCodesRequest{}
-		var fernTestValueStatus *v5.DeviceCodeStatus
+		var fernTestValueStatus *v6.DeviceCodeStatus
 		obj.SetStatus(fernTestValueStatus)
 		assert.Equal(t, fernTestValueStatus, obj.Status)
 		assert.NotNil(t, obj.explicitFields)
@@ -241,7 +241,7 @@ func TestSettersMarkExplicitListCodesRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &ListCodesRequest{}
-		var fernTestValueProductType *v5.ProductType
+		var fernTestValueProductType *v6.ProductType
 
 		// Act
 		obj.SetProductType(fernTestValueProductType)
@@ -272,7 +272,7 @@ func TestSettersMarkExplicitListCodesRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &ListCodesRequest{}
-		var fernTestValueStatus *v5.DeviceCodeStatus
+		var fernTestValueStatus *v6.DeviceCodeStatus
 
 		// Act
 		obj.SetStatus(fernTestValueStatus)

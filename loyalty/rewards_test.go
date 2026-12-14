@@ -4,7 +4,7 @@ package loyalty
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -13,7 +13,7 @@ import (
 func TestSettersCreateLoyaltyRewardRequest(t *testing.T) {
 	t.Run("SetReward", func(t *testing.T) {
 		obj := &CreateLoyaltyRewardRequest{}
-		var fernTestValueReward *v5.LoyaltyReward
+		var fernTestValueReward *v6.LoyaltyReward
 		obj.SetReward(fernTestValueReward)
 		assert.Equal(t, fernTestValueReward, obj.Reward)
 		assert.NotNil(t, obj.explicitFields)
@@ -34,7 +34,7 @@ func TestSettersMarkExplicitCreateLoyaltyRewardRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateLoyaltyRewardRequest{}
-		var fernTestValueReward *v5.LoyaltyReward
+		var fernTestValueReward *v6.LoyaltyReward
 
 		// Act
 		obj.SetReward(fernTestValueReward)
@@ -310,7 +310,7 @@ func TestSettersMarkExplicitRedeemLoyaltyRewardRequest(t *testing.T) {
 func TestSettersSearchLoyaltyRewardsRequest(t *testing.T) {
 	t.Run("SetQuery", func(t *testing.T) {
 		obj := &SearchLoyaltyRewardsRequest{}
-		var fernTestValueQuery *v5.SearchLoyaltyRewardsRequestLoyaltyRewardQuery
+		var fernTestValueQuery *v6.SearchLoyaltyRewardsRequestLoyaltyRewardQuery
 		obj.SetQuery(fernTestValueQuery)
 		assert.Equal(t, fernTestValueQuery, obj.Query)
 		assert.NotNil(t, obj.explicitFields)
@@ -339,7 +339,7 @@ func TestSettersMarkExplicitSearchLoyaltyRewardsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &SearchLoyaltyRewardsRequest{}
-		var fernTestValueQuery *v5.SearchLoyaltyRewardsRequestLoyaltyRewardQuery
+		var fernTestValueQuery *v6.SearchLoyaltyRewardsRequestLoyaltyRewardQuery
 
 		// Act
 		obj.SetQuery(fernTestValueQuery)

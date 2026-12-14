@@ -6,13 +6,13 @@ import (
 	context "context"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	customattributedefinitions "github.com/square/square-go-sdk/v5/locations/customattributedefinitions"
-	customattributes "github.com/square/square-go-sdk/v5/locations/customattributes"
-	transactions "github.com/square/square-go-sdk/v5/locations/transactions"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	customattributedefinitions "github.com/square/square-go-sdk/v6/locations/customattributedefinitions"
+	customattributes "github.com/square/square-go-sdk/v6/locations/customattributes"
+	transactions "github.com/square/square-go-sdk/v6/locations/transactions"
+	option "github.com/square/square-go-sdk/v6/option"
 )
 
 type Client struct {

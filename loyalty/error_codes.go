@@ -3,7 +3,7 @@
 package loyalty
 
 import (
-	internal "github.com/square/square-go-sdk/v5/internal"
+	internal "github.com/square/square-go-sdk/v6/internal"
 )
 
 var ErrorCodes internal.ErrorCodes = internal.ErrorCodes{}

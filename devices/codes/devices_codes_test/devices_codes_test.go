@@ -10,10 +10,10 @@ import (
 	os "os"
 	testing "testing"
 
-	square "github.com/square/square-go-sdk/v5"
-	client "github.com/square/square-go-sdk/v5/client"
-	devices "github.com/square/square-go-sdk/v5/devices"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	client "github.com/square/square-go-sdk/v6/client"
+	devices "github.com/square/square-go-sdk/v6/devices"
+	option "github.com/square/square-go-sdk/v6/option"
 	require "github.com/stretchr/testify/require"
 )
 

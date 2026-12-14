@@ -4,7 +4,7 @@ package labor
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersUpdateWorkweekConfigRequest(t *testing.T) {
 
 	t.Run("SetWorkweekConfig", func(t *testing.T) {
 		obj := &UpdateWorkweekConfigRequest{}
-		var fernTestValueWorkweekConfig *v5.WorkweekConfig
+		var fernTestValueWorkweekConfig *v6.WorkweekConfig
 		obj.SetWorkweekConfig(fernTestValueWorkweekConfig)
 		assert.Equal(t, fernTestValueWorkweekConfig, obj.WorkweekConfig)
 		assert.NotNil(t, obj.explicitFields)
@@ -65,7 +65,7 @@ func TestSettersMarkExplicitUpdateWorkweekConfigRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdateWorkweekConfigRequest{}
-		var fernTestValueWorkweekConfig *v5.WorkweekConfig
+		var fernTestValueWorkweekConfig *v6.WorkweekConfig
 
 		// Act
 		obj.SetWorkweekConfig(fernTestValueWorkweekConfig)

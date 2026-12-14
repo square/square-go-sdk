@@ -4,7 +4,7 @@ package teammembers
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -66,7 +66,7 @@ func TestSettersUpdateWageSettingRequest(t *testing.T) {
 
 	t.Run("SetWageSetting", func(t *testing.T) {
 		obj := &UpdateWageSettingRequest{}
-		var fernTestValueWageSetting *v5.WageSetting
+		var fernTestValueWageSetting *v6.WageSetting
 		obj.SetWageSetting(fernTestValueWageSetting)
 		assert.Equal(t, fernTestValueWageSetting, obj.WageSetting)
 		assert.NotNil(t, obj.explicitFields)
@@ -110,7 +110,7 @@ func TestSettersMarkExplicitUpdateWageSettingRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdateWageSettingRequest{}
-		var fernTestValueWageSetting *v5.WageSetting
+		var fernTestValueWageSetting *v6.WageSetting
 
 		// Act
 		obj.SetWageSetting(fernTestValueWageSetting)

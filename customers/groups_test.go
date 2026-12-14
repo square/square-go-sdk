@@ -4,7 +4,7 @@ package customers
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -105,7 +105,7 @@ func TestSettersCreateCustomerGroupRequest(t *testing.T) {
 
 	t.Run("SetGroup", func(t *testing.T) {
 		obj := &CreateCustomerGroupRequest{}
-		var fernTestValueGroup *v5.CustomerGroup
+		var fernTestValueGroup *v6.CustomerGroup
 		obj.SetGroup(fernTestValueGroup)
 		assert.Equal(t, fernTestValueGroup, obj.Group)
 		assert.NotNil(t, obj.explicitFields)
@@ -149,7 +149,7 @@ func TestSettersMarkExplicitCreateCustomerGroupRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateCustomerGroupRequest{}
-		var fernTestValueGroup *v5.CustomerGroup
+		var fernTestValueGroup *v6.CustomerGroup
 
 		// Act
 		obj.SetGroup(fernTestValueGroup)
@@ -447,7 +447,7 @@ func TestSettersUpdateCustomerGroupRequest(t *testing.T) {
 
 	t.Run("SetGroup", func(t *testing.T) {
 		obj := &UpdateCustomerGroupRequest{}
-		var fernTestValueGroup *v5.CustomerGroup
+		var fernTestValueGroup *v6.CustomerGroup
 		obj.SetGroup(fernTestValueGroup)
 		assert.Equal(t, fernTestValueGroup, obj.Group)
 		assert.NotNil(t, obj.explicitFields)
@@ -491,7 +491,7 @@ func TestSettersMarkExplicitUpdateCustomerGroupRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdateCustomerGroupRequest{}
-		var fernTestValueGroup *v5.CustomerGroup
+		var fernTestValueGroup *v6.CustomerGroup
 
 		// Act
 		obj.SetGroup(fernTestValueGroup)

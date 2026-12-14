@@ -4,7 +4,7 @@ package orders
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -13,7 +13,7 @@ import (
 func TestSettersCreateOrderCustomAttributeDefinitionRequest(t *testing.T) {
 	t.Run("SetCustomAttributeDefinition", func(t *testing.T) {
 		obj := &CreateOrderCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
 		assert.Equal(t, fernTestValueCustomAttributeDefinition, obj.CustomAttributeDefinition)
 		assert.NotNil(t, obj.explicitFields)
@@ -34,7 +34,7 @@ func TestSettersMarkExplicitCreateOrderCustomAttributeDefinitionRequest(t *testi
 		t.Parallel()
 		// Arrange
 		obj := &CreateOrderCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 
 		// Act
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
@@ -226,7 +226,7 @@ func TestSettersMarkExplicitGetCustomAttributeDefinitionsRequest(t *testing.T) {
 func TestSettersListCustomAttributeDefinitionsRequest(t *testing.T) {
 	t.Run("SetVisibilityFilter", func(t *testing.T) {
 		obj := &ListCustomAttributeDefinitionsRequest{}
-		var fernTestValueVisibilityFilter *v5.VisibilityFilter
+		var fernTestValueVisibilityFilter *v6.VisibilityFilter
 		obj.SetVisibilityFilter(fernTestValueVisibilityFilter)
 		assert.Equal(t, fernTestValueVisibilityFilter, obj.VisibilityFilter)
 		assert.NotNil(t, obj.explicitFields)
@@ -255,7 +255,7 @@ func TestSettersMarkExplicitListCustomAttributeDefinitionsRequest(t *testing.T) 
 		t.Parallel()
 		// Arrange
 		obj := &ListCustomAttributeDefinitionsRequest{}
-		var fernTestValueVisibilityFilter *v5.VisibilityFilter
+		var fernTestValueVisibilityFilter *v6.VisibilityFilter
 
 		// Act
 		obj.SetVisibilityFilter(fernTestValueVisibilityFilter)
@@ -357,7 +357,7 @@ func TestSettersUpdateOrderCustomAttributeDefinitionRequest(t *testing.T) {
 
 	t.Run("SetCustomAttributeDefinition", func(t *testing.T) {
 		obj := &UpdateOrderCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
 		assert.Equal(t, fernTestValueCustomAttributeDefinition, obj.CustomAttributeDefinition)
 		assert.NotNil(t, obj.explicitFields)
@@ -409,7 +409,7 @@ func TestSettersMarkExplicitUpdateOrderCustomAttributeDefinitionRequest(t *testi
 		t.Parallel()
 		// Arrange
 		obj := &UpdateOrderCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 
 		// Act
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)

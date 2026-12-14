@@ -5,9 +5,9 @@ package client
 import (
 	os "os"
 
-	shifts "github.com/square/square-go-sdk/v5/cashdrawers/shifts"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	shifts "github.com/square/square-go-sdk/v6/cashdrawers/shifts"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
 )
 
 type Client struct {

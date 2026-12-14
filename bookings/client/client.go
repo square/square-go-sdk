@@ -7,14 +7,14 @@ import (
 	http "net/http"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	customattributedefinitions "github.com/square/square-go-sdk/v5/bookings/customattributedefinitions"
-	customattributes "github.com/square/square-go-sdk/v5/bookings/customattributes"
-	locationprofiles "github.com/square/square-go-sdk/v5/bookings/locationprofiles"
-	teammemberprofiles "github.com/square/square-go-sdk/v5/bookings/teammemberprofiles"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	customattributedefinitions "github.com/square/square-go-sdk/v6/bookings/customattributedefinitions"
+	customattributes "github.com/square/square-go-sdk/v6/bookings/customattributes"
+	locationprofiles "github.com/square/square-go-sdk/v6/bookings/locationprofiles"
+	teammemberprofiles "github.com/square/square-go-sdk/v6/bookings/teammemberprofiles"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	option "github.com/square/square-go-sdk/v6/option"
 )
 
 type Client struct {

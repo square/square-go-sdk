@@ -4,7 +4,7 @@ package loyalty
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -29,7 +29,7 @@ func TestSettersCalculateLoyaltyPointsRequest(t *testing.T) {
 
 	t.Run("SetTransactionAmountMoney", func(t *testing.T) {
 		obj := &CalculateLoyaltyPointsRequest{}
-		var fernTestValueTransactionAmountMoney *v5.Money
+		var fernTestValueTransactionAmountMoney *v6.Money
 		obj.SetTransactionAmountMoney(fernTestValueTransactionAmountMoney)
 		assert.Equal(t, fernTestValueTransactionAmountMoney, obj.TransactionAmountMoney)
 		assert.NotNil(t, obj.explicitFields)
@@ -112,7 +112,7 @@ func TestSettersMarkExplicitCalculateLoyaltyPointsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CalculateLoyaltyPointsRequest{}
-		var fernTestValueTransactionAmountMoney *v5.Money
+		var fernTestValueTransactionAmountMoney *v6.Money
 
 		// Act
 		obj.SetTransactionAmountMoney(fernTestValueTransactionAmountMoney)

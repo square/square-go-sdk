@@ -8,12 +8,12 @@ import (
 	http "net/http"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	customattributedefinitions "github.com/square/square-go-sdk/v5/merchants/customattributedefinitions"
-	customattributes "github.com/square/square-go-sdk/v5/merchants/customattributes"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	customattributedefinitions "github.com/square/square-go-sdk/v6/merchants/customattributedefinitions"
+	customattributes "github.com/square/square-go-sdk/v6/merchants/customattributes"
+	option "github.com/square/square-go-sdk/v6/option"
 )
 
 type Client struct {

@@ -3,7 +3,7 @@
 package integration
 
 import (
-	square "github.com/square/square-go-sdk/v5"
+	square "github.com/square/square-go-sdk/v6"
 )
 
 // Simplified data structure for [square.OrderLineItem].
