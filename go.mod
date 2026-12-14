@@ -1,4 +1,4 @@
-module github.com/square/square-go-sdk/v5
+module github.com/square/square-go-sdk/v6
 
 go 1.21
 

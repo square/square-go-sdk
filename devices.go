@@ -5,7 +5,7 @@ package square
 import (
 	json "encoding/json"
 	fmt "fmt"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	big "math/big"
 )
 
@@ -99,7 +99,54 @@ func (l *ListDevicesRequest) SetLocationID(locationID *string) {
 	l.require(listDevicesRequestFieldLocationID)
 }
 
-type ApplicationType = string
+type ApplicationType string
+
+const (
+	ApplicationTypeSquarePos    ApplicationType = "SQUARE_POS"
+	ApplicationTypeRetail       ApplicationType = "RETAIL"
+	ApplicationTypeRestaurant   ApplicationType = "RESTAURANT"
+	ApplicationTypeInvoices     ApplicationType = "INVOICES"
+	ApplicationTypeAppointments ApplicationType = "APPOINTMENTS"
+	ApplicationTypeKds          ApplicationType = "KDS"
+	ApplicationTypeTerminalAPI  ApplicationType = "TERMINAL_API"
+	ApplicationTypeReaderSdk    ApplicationType = "READER_SDK"
+	ApplicationTypeFnbKiosk     ApplicationType = "FNB_KIOSK"
+	ApplicationTypeKiosk        ApplicationType = "KIOSK"
+	ApplicationTypeSquidKiosk   ApplicationType = "SQUID_KIOSK"
+)
+
+func NewApplicationTypeFromString(s string) (ApplicationType, error) {
+	switch s {
+	case "SQUARE_POS":
+		return ApplicationTypeSquarePos, nil
+	case "RETAIL":
+		return ApplicationTypeRetail, nil
+	case "RESTAURANT":
+		return ApplicationTypeRestaurant, nil
+	case "INVOICES":
+		return ApplicationTypeInvoices, nil
+	case "APPOINTMENTS":
+		return ApplicationTypeAppointments, nil
+	case "KDS":
+		return ApplicationTypeKds, nil
+	case "TERMINAL_API":
+		return ApplicationTypeTerminalAPI, nil
+	case "READER_SDK":
+		return ApplicationTypeReaderSdk, nil
+	case "FNB_KIOSK":
+		return ApplicationTypeFnbKiosk, nil
+	case "KIOSK":
+		return ApplicationTypeKiosk, nil
+	case "SQUID_KIOSK":
+		return ApplicationTypeSquidKiosk, nil
+	}
+	var t ApplicationType
+	return "", fmt.Errorf("%s is not a valid %T", s, t)
+}
+
+func (a ApplicationType) Ptr() *ApplicationType {
+	return &a
+}
 
 var (
 	componentFieldType               = big.NewInt(1 << 0)
@@ -690,16 +737,31 @@ func (d *DeviceAttributes) String() string {
 type DeviceAttributesDeviceType string
 
 const (
-	DeviceAttributesDeviceTypeTerminal DeviceAttributesDeviceType = "TERMINAL"
-	DeviceAttributesDeviceTypeHandheld DeviceAttributesDeviceType = "HANDHELD"
+	DeviceAttributesDeviceTypeTerminal    DeviceAttributesDeviceType = "TERMINAL"
+	DeviceAttributesDeviceTypeRegister    DeviceAttributesDeviceType = "REGISTER"
+	DeviceAttributesDeviceTypeIos         DeviceAttributesDeviceType = "IOS"
+	DeviceAttributesDeviceTypeAndroid     DeviceAttributesDeviceType = "ANDROID"
+	DeviceAttributesDeviceTypeHandheld    DeviceAttributesDeviceType = "HANDHELD"
+	DeviceAttributesDeviceTypeKiosk       DeviceAttributesDeviceType = "KIOSK"
+	DeviceAttributesDeviceTypeSoloStation DeviceAttributesDeviceType = "SOLO_STATION"
 )
 
 func NewDeviceAttributesDeviceTypeFromString(s string) (DeviceAttributesDeviceType, error) {
 	switch s {
 	case "TERMINAL":
 		return DeviceAttributesDeviceTypeTerminal, nil
+	case "REGISTER":
+		return DeviceAttributesDeviceTypeRegister, nil
+	case "IOS":
+		return DeviceAttributesDeviceTypeIos, nil
+	case "ANDROID":
+		return DeviceAttributesDeviceTypeAndroid, nil
 	case "HANDHELD":
 		return DeviceAttributesDeviceTypeHandheld, nil
+	case "KIOSK":
+		return DeviceAttributesDeviceTypeKiosk, nil
+	case "SOLO_STATION":
+		return DeviceAttributesDeviceTypeSoloStation, nil
 	}
 	var t DeviceAttributesDeviceType
 	return "", fmt.Errorf("%s is not a valid %T", s, t)
@@ -738,6 +800,13 @@ type DeviceComponentDetailsApplicationDetails struct {
 
 	extraProperties map[string]interface{}
 	rawJSON         json.RawMessage
+}
+
+func (d *DeviceComponentDetailsApplicationDetails) GetApplicationType() *ApplicationType {
+	if d == nil {
+		return nil
+	}
+	return d.ApplicationType
 }
 
 func (d *DeviceComponentDetailsApplicationDetails) GetVersion() *string {

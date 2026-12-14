@@ -4,7 +4,7 @@ package terminal
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -66,7 +66,7 @@ func TestSettersCreateTerminalRefundRequest(t *testing.T) {
 
 	t.Run("SetRefund", func(t *testing.T) {
 		obj := &CreateTerminalRefundRequest{}
-		var fernTestValueRefund *v5.TerminalRefund
+		var fernTestValueRefund *v6.TerminalRefund
 		obj.SetRefund(fernTestValueRefund)
 		assert.Equal(t, fernTestValueRefund, obj.Refund)
 		assert.NotNil(t, obj.explicitFields)
@@ -110,7 +110,7 @@ func TestSettersMarkExplicitCreateTerminalRefundRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateTerminalRefundRequest{}
-		var fernTestValueRefund *v5.TerminalRefund
+		var fernTestValueRefund *v6.TerminalRefund
 
 		// Act
 		obj.SetRefund(fernTestValueRefund)
@@ -187,7 +187,7 @@ func TestSettersMarkExplicitGetRefundsRequest(t *testing.T) {
 func TestSettersSearchTerminalRefundsRequest(t *testing.T) {
 	t.Run("SetQuery", func(t *testing.T) {
 		obj := &SearchTerminalRefundsRequest{}
-		var fernTestValueQuery *v5.TerminalRefundQuery
+		var fernTestValueQuery *v6.TerminalRefundQuery
 		obj.SetQuery(fernTestValueQuery)
 		assert.Equal(t, fernTestValueQuery, obj.Query)
 		assert.NotNil(t, obj.explicitFields)
@@ -216,7 +216,7 @@ func TestSettersMarkExplicitSearchTerminalRefundsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &SearchTerminalRefundsRequest{}
-		var fernTestValueQuery *v5.TerminalRefundQuery
+		var fernTestValueQuery *v6.TerminalRefundQuery
 
 		// Act
 		obj.SetQuery(fernTestValueQuery)

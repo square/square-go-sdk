@@ -4,7 +4,7 @@ package catalog
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -228,7 +228,7 @@ func TestSettersUpsertCatalogObjectRequest(t *testing.T) {
 
 	t.Run("SetObject", func(t *testing.T) {
 		obj := &UpsertCatalogObjectRequest{}
-		var fernTestValueObject *v5.CatalogObject
+		var fernTestValueObject *v6.CatalogObject
 		obj.SetObject(fernTestValueObject)
 		assert.Equal(t, fernTestValueObject, obj.Object)
 		assert.NotNil(t, obj.explicitFields)
@@ -272,7 +272,7 @@ func TestSettersMarkExplicitUpsertCatalogObjectRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpsertCatalogObjectRequest{}
-		var fernTestValueObject *v5.CatalogObject
+		var fernTestValueObject *v6.CatalogObject
 
 		// Act
 		obj.SetObject(fernTestValueObject)

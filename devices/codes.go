@@ -4,8 +4,8 @@ package devices
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	v6 "github.com/square/square-go-sdk/v6"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	big "math/big"
 )
 
@@ -21,7 +21,7 @@ type CreateDeviceCodeRequest struct {
 	// See [Idempotency keys](https://developer.squareup.com/docs/build-basics/common-api-patterns/idempotency) for more information.
 	IdempotencyKey string `json:"idempotency_key" url:"-"`
 	// The device code to create.
-	DeviceCode *v5.DeviceCode `json:"device_code" url:"-"`
+	DeviceCode *v6.DeviceCode `json:"device_code" url:"-"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -45,7 +45,7 @@ func (c *CreateDeviceCodeRequest) SetIdempotencyKey(idempotencyKey string) {
 
 // SetDeviceCode sets the DeviceCode field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (c *CreateDeviceCodeRequest) SetDeviceCode(deviceCode *v5.DeviceCode) {
+func (c *CreateDeviceCodeRequest) SetDeviceCode(deviceCode *v6.DeviceCode) {
 	c.DeviceCode = deviceCode
 	c.require(createDeviceCodeRequestFieldDeviceCode)
 }
@@ -117,10 +117,10 @@ type ListCodesRequest struct {
 	LocationID *string `json:"-" url:"location_id,omitempty"`
 	// If specified, only returns DeviceCodes targeting the specified product type.
 	// Returns DeviceCodes of all product types if empty.
-	ProductType *v5.ProductType `json:"-" url:"product_type,omitempty"`
+	ProductType *v6.ProductType `json:"-" url:"product_type,omitempty"`
 	// If specified, returns DeviceCodes with the specified statuses.
 	// Returns DeviceCodes of status `PAIRED` and `UNPAIRED` if empty.
-	Status *v5.DeviceCodeStatus `json:"-" url:"status,omitempty"`
+	Status *v6.DeviceCodeStatus `json:"-" url:"status,omitempty"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -151,14 +151,14 @@ func (l *ListCodesRequest) SetLocationID(locationID *string) {
 
 // SetProductType sets the ProductType field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (l *ListCodesRequest) SetProductType(productType *v5.ProductType) {
+func (l *ListCodesRequest) SetProductType(productType *v6.ProductType) {
 	l.ProductType = productType
 	l.require(listCodesRequestFieldProductType)
 }
 
 // SetStatus sets the Status field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (l *ListCodesRequest) SetStatus(status *v5.DeviceCodeStatus) {
+func (l *ListCodesRequest) SetStatus(status *v6.DeviceCodeStatus) {
 	l.Status = status
 	l.require(listCodesRequestFieldStatus)
 }

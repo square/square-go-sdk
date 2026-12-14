@@ -5,7 +5,7 @@ package square
 import (
 	json "encoding/json"
 	fmt "fmt"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	io "io"
 	big "math/big"
 )

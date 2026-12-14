@@ -4,7 +4,7 @@ package checkout
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -29,7 +29,7 @@ func TestSettersCreatePaymentLinkRequest(t *testing.T) {
 
 	t.Run("SetQuickPay", func(t *testing.T) {
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValueQuickPay *v5.QuickPay
+		var fernTestValueQuickPay *v6.QuickPay
 		obj.SetQuickPay(fernTestValueQuickPay)
 		assert.Equal(t, fernTestValueQuickPay, obj.QuickPay)
 		assert.NotNil(t, obj.explicitFields)
@@ -37,7 +37,7 @@ func TestSettersCreatePaymentLinkRequest(t *testing.T) {
 
 	t.Run("SetOrder", func(t *testing.T) {
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValueOrder *v5.Order
+		var fernTestValueOrder *v6.Order
 		obj.SetOrder(fernTestValueOrder)
 		assert.Equal(t, fernTestValueOrder, obj.Order)
 		assert.NotNil(t, obj.explicitFields)
@@ -45,7 +45,7 @@ func TestSettersCreatePaymentLinkRequest(t *testing.T) {
 
 	t.Run("SetCheckoutOptions", func(t *testing.T) {
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValueCheckoutOptions *v5.CheckoutOptions
+		var fernTestValueCheckoutOptions *v6.CheckoutOptions
 		obj.SetCheckoutOptions(fernTestValueCheckoutOptions)
 		assert.Equal(t, fernTestValueCheckoutOptions, obj.CheckoutOptions)
 		assert.NotNil(t, obj.explicitFields)
@@ -53,7 +53,7 @@ func TestSettersCreatePaymentLinkRequest(t *testing.T) {
 
 	t.Run("SetPrePopulatedData", func(t *testing.T) {
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValuePrePopulatedData *v5.PrePopulatedData
+		var fernTestValuePrePopulatedData *v6.PrePopulatedData
 		obj.SetPrePopulatedData(fernTestValuePrePopulatedData)
 		assert.Equal(t, fernTestValuePrePopulatedData, obj.PrePopulatedData)
 		assert.NotNil(t, obj.explicitFields)
@@ -136,7 +136,7 @@ func TestSettersMarkExplicitCreatePaymentLinkRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValueQuickPay *v5.QuickPay
+		var fernTestValueQuickPay *v6.QuickPay
 
 		// Act
 		obj.SetQuickPay(fernTestValueQuickPay)
@@ -167,7 +167,7 @@ func TestSettersMarkExplicitCreatePaymentLinkRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValueOrder *v5.Order
+		var fernTestValueOrder *v6.Order
 
 		// Act
 		obj.SetOrder(fernTestValueOrder)
@@ -198,7 +198,7 @@ func TestSettersMarkExplicitCreatePaymentLinkRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValueCheckoutOptions *v5.CheckoutOptions
+		var fernTestValueCheckoutOptions *v6.CheckoutOptions
 
 		// Act
 		obj.SetCheckoutOptions(fernTestValueCheckoutOptions)
@@ -229,7 +229,7 @@ func TestSettersMarkExplicitCreatePaymentLinkRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreatePaymentLinkRequest{}
-		var fernTestValuePrePopulatedData *v5.PrePopulatedData
+		var fernTestValuePrePopulatedData *v6.PrePopulatedData
 
 		// Act
 		obj.SetPrePopulatedData(fernTestValuePrePopulatedData)
@@ -474,7 +474,7 @@ func TestSettersUpdatePaymentLinkRequest(t *testing.T) {
 
 	t.Run("SetPaymentLink", func(t *testing.T) {
 		obj := &UpdatePaymentLinkRequest{}
-		var fernTestValuePaymentLink *v5.PaymentLink
+		var fernTestValuePaymentLink *v6.PaymentLink
 		obj.SetPaymentLink(fernTestValuePaymentLink)
 		assert.Equal(t, fernTestValuePaymentLink, obj.PaymentLink)
 		assert.NotNil(t, obj.explicitFields)
@@ -518,7 +518,7 @@ func TestSettersMarkExplicitUpdatePaymentLinkRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdatePaymentLinkRequest{}
-		var fernTestValuePaymentLink *v5.PaymentLink
+		var fernTestValuePaymentLink *v6.PaymentLink
 
 		// Act
 		obj.SetPaymentLink(fernTestValuePaymentLink)

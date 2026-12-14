@@ -4,7 +4,7 @@ package customers
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -437,7 +437,7 @@ func TestSettersUpsertCustomerCustomAttributeRequest(t *testing.T) {
 
 	t.Run("SetCustomAttribute", func(t *testing.T) {
 		obj := &UpsertCustomerCustomAttributeRequest{}
-		var fernTestValueCustomAttribute *v5.CustomAttribute
+		var fernTestValueCustomAttribute *v6.CustomAttribute
 		obj.SetCustomAttribute(fernTestValueCustomAttribute)
 		assert.Equal(t, fernTestValueCustomAttribute, obj.CustomAttribute)
 		assert.NotNil(t, obj.explicitFields)
@@ -520,7 +520,7 @@ func TestSettersMarkExplicitUpsertCustomerCustomAttributeRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpsertCustomerCustomAttributeRequest{}
-		var fernTestValueCustomAttribute *v5.CustomAttribute
+		var fernTestValueCustomAttribute *v6.CustomAttribute
 
 		// Act
 		obj.SetCustomAttribute(fernTestValueCustomAttribute)

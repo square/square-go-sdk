@@ -4,7 +4,7 @@ package cashdrawers
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -105,7 +105,7 @@ func TestSettersListShiftsRequest(t *testing.T) {
 
 	t.Run("SetSortOrder", func(t *testing.T) {
 		obj := &ListShiftsRequest{}
-		var fernTestValueSortOrder *v5.SortOrder
+		var fernTestValueSortOrder *v6.SortOrder
 		obj.SetSortOrder(fernTestValueSortOrder)
 		assert.Equal(t, fernTestValueSortOrder, obj.SortOrder)
 		assert.NotNil(t, obj.explicitFields)
@@ -181,7 +181,7 @@ func TestSettersMarkExplicitListShiftsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &ListShiftsRequest{}
-		var fernTestValueSortOrder *v5.SortOrder
+		var fernTestValueSortOrder *v6.SortOrder
 
 		// Act
 		obj.SetSortOrder(fernTestValueSortOrder)

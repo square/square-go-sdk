@@ -4,8 +4,8 @@ package locations
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	v6 "github.com/square/square-go-sdk/v6"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	big "math/big"
 )
 
@@ -16,7 +16,7 @@ var (
 type BulkDeleteLocationCustomAttributesRequest struct {
 	// The data used to update the `CustomAttribute` objects.
 	// The keys must be unique and are used to map to the corresponding response.
-	Values map[string]*v5.BulkDeleteLocationCustomAttributesRequestLocationCustomAttributeDeleteRequest `json:"values" url:"-"`
+	Values map[string]*v6.BulkDeleteLocationCustomAttributesRequestLocationCustomAttributeDeleteRequest `json:"values" url:"-"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -33,7 +33,7 @@ func (b *BulkDeleteLocationCustomAttributesRequest) require(field *big.Int) {
 
 // SetValues sets the Values field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (b *BulkDeleteLocationCustomAttributesRequest) SetValues(values map[string]*v5.BulkDeleteLocationCustomAttributesRequestLocationCustomAttributeDeleteRequest) {
+func (b *BulkDeleteLocationCustomAttributesRequest) SetValues(values map[string]*v6.BulkDeleteLocationCustomAttributesRequestLocationCustomAttributeDeleteRequest) {
 	b.Values = values
 	b.require(bulkDeleteLocationCustomAttributesRequestFieldValues)
 }
@@ -67,7 +67,7 @@ type BulkUpsertLocationCustomAttributesRequest struct {
 	// A map containing 1 to 25 individual upsert requests. For each request, provide an
 	// arbitrary ID that is unique for this `BulkUpsertLocationCustomAttributes` request and the
 	// information needed to create or update a custom attribute.
-	Values map[string]*v5.BulkUpsertLocationCustomAttributesRequestLocationCustomAttributeUpsertRequest `json:"values" url:"-"`
+	Values map[string]*v6.BulkUpsertLocationCustomAttributesRequestLocationCustomAttributeUpsertRequest `json:"values" url:"-"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -84,7 +84,7 @@ func (b *BulkUpsertLocationCustomAttributesRequest) require(field *big.Int) {
 
 // SetValues sets the Values field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (b *BulkUpsertLocationCustomAttributesRequest) SetValues(values map[string]*v5.BulkUpsertLocationCustomAttributesRequestLocationCustomAttributeUpsertRequest) {
+func (b *BulkUpsertLocationCustomAttributesRequest) SetValues(values map[string]*v6.BulkUpsertLocationCustomAttributesRequestLocationCustomAttributeUpsertRequest) {
 	b.Values = values
 	b.require(bulkUpsertLocationCustomAttributesRequestFieldValues)
 }
@@ -227,7 +227,7 @@ type ListCustomAttributesRequest struct {
 	// The ID of the target [location](entity:Location).
 	LocationID string `json:"-" url:"-"`
 	// Filters the `CustomAttributeDefinition` results by their `visibility` values.
-	VisibilityFilter *v5.VisibilityFilter `json:"-" url:"visibility_filter,omitempty"`
+	VisibilityFilter *v6.VisibilityFilter `json:"-" url:"visibility_filter,omitempty"`
 	// The maximum number of results to return in a single paged response. This limit is advisory.
 	// The response might contain more or fewer results. The minimum value is 1 and the maximum value is 100.
 	// The default value is 20. For more information, see [Pagination](https://developer.squareup.com/docs/build-basics/common-api-patterns/pagination).
@@ -263,7 +263,7 @@ func (l *ListCustomAttributesRequest) SetLocationID(locationID string) {
 
 // SetVisibilityFilter sets the VisibilityFilter field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (l *ListCustomAttributesRequest) SetVisibilityFilter(visibilityFilter *v5.VisibilityFilter) {
+func (l *ListCustomAttributesRequest) SetVisibilityFilter(visibilityFilter *v6.VisibilityFilter) {
 	l.VisibilityFilter = visibilityFilter
 	l.require(listCustomAttributesRequestFieldVisibilityFilter)
 }
@@ -309,7 +309,7 @@ type UpsertLocationCustomAttributeRequest struct {
 	// - `version`. To enable [optimistic concurrency](https://developer.squareup.com/docs/build-basics/common-api-patterns/optimistic-concurrency)
 	// control for an update operation, include the current version of the custom attribute.
 	// If this is not important for your application, version can be set to -1.
-	CustomAttribute *v5.CustomAttribute `json:"custom_attribute" url:"-"`
+	CustomAttribute *v6.CustomAttribute `json:"custom_attribute" url:"-"`
 	// A unique identifier for this request, used to ensure idempotency. For more information,
 	// see [Idempotency](https://developer.squareup.com/docs/build-basics/common-api-patterns/idempotency).
 	IdempotencyKey *string `json:"idempotency_key,omitempty" url:"-"`
@@ -343,7 +343,7 @@ func (u *UpsertLocationCustomAttributeRequest) SetKey(key string) {
 
 // SetCustomAttribute sets the CustomAttribute field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (u *UpsertLocationCustomAttributeRequest) SetCustomAttribute(customAttribute *v5.CustomAttribute) {
+func (u *UpsertLocationCustomAttributeRequest) SetCustomAttribute(customAttribute *v6.CustomAttribute) {
 	u.CustomAttribute = customAttribute
 	u.require(upsertLocationCustomAttributeRequestFieldCustomAttribute)
 }

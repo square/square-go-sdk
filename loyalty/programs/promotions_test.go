@@ -4,7 +4,7 @@ package programs
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -105,7 +105,7 @@ func TestSettersCreateLoyaltyPromotionRequest(t *testing.T) {
 
 	t.Run("SetLoyaltyPromotion", func(t *testing.T) {
 		obj := &CreateLoyaltyPromotionRequest{}
-		var fernTestValueLoyaltyPromotion *v5.LoyaltyPromotion
+		var fernTestValueLoyaltyPromotion *v6.LoyaltyPromotion
 		obj.SetLoyaltyPromotion(fernTestValueLoyaltyPromotion)
 		assert.Equal(t, fernTestValueLoyaltyPromotion, obj.LoyaltyPromotion)
 		assert.NotNil(t, obj.explicitFields)
@@ -157,7 +157,7 @@ func TestSettersMarkExplicitCreateLoyaltyPromotionRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateLoyaltyPromotionRequest{}
-		var fernTestValueLoyaltyPromotion *v5.LoyaltyPromotion
+		var fernTestValueLoyaltyPromotion *v6.LoyaltyPromotion
 
 		// Act
 		obj.SetLoyaltyPromotion(fernTestValueLoyaltyPromotion)
@@ -312,7 +312,7 @@ func TestSettersListPromotionsRequest(t *testing.T) {
 
 	t.Run("SetStatus", func(t *testing.T) {
 		obj := &ListPromotionsRequest{}
-		var fernTestValueStatus *v5.LoyaltyPromotionStatus
+		var fernTestValueStatus *v6.LoyaltyPromotionStatus
 		obj.SetStatus(fernTestValueStatus)
 		assert.Equal(t, fernTestValueStatus, obj.Status)
 		assert.NotNil(t, obj.explicitFields)
@@ -372,7 +372,7 @@ func TestSettersMarkExplicitListPromotionsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &ListPromotionsRequest{}
-		var fernTestValueStatus *v5.LoyaltyPromotionStatus
+		var fernTestValueStatus *v6.LoyaltyPromotionStatus
 
 		// Act
 		obj.SetStatus(fernTestValueStatus)

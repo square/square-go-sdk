@@ -6,15 +6,15 @@ import (
 	context "context"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	breaktypes "github.com/square/square-go-sdk/v5/labor/breaktypes"
-	employeewages "github.com/square/square-go-sdk/v5/labor/employeewages"
-	shifts "github.com/square/square-go-sdk/v5/labor/shifts"
-	teammemberwages "github.com/square/square-go-sdk/v5/labor/teammemberwages"
-	workweekconfigs "github.com/square/square-go-sdk/v5/labor/workweekconfigs"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	breaktypes "github.com/square/square-go-sdk/v6/labor/breaktypes"
+	employeewages "github.com/square/square-go-sdk/v6/labor/employeewages"
+	shifts "github.com/square/square-go-sdk/v6/labor/shifts"
+	teammemberwages "github.com/square/square-go-sdk/v6/labor/teammemberwages"
+	workweekconfigs "github.com/square/square-go-sdk/v6/labor/workweekconfigs"
+	option "github.com/square/square-go-sdk/v6/option"
 )
 
 type Client struct {

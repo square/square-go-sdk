@@ -4,8 +4,8 @@ package labor
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	v6 "github.com/square/square-go-sdk/v6"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	big "math/big"
 )
 
@@ -18,7 +18,7 @@ type UpdateWorkweekConfigRequest struct {
 	// The UUID for the `WorkweekConfig` object being updated.
 	ID string `json:"-" url:"-"`
 	// The updated `WorkweekConfig` object.
-	WorkweekConfig *v5.WorkweekConfig `json:"workweek_config" url:"-"`
+	WorkweekConfig *v6.WorkweekConfig `json:"workweek_config" url:"-"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -42,7 +42,7 @@ func (u *UpdateWorkweekConfigRequest) SetID(id string) {
 
 // SetWorkweekConfig sets the WorkweekConfig field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (u *UpdateWorkweekConfigRequest) SetWorkweekConfig(workweekConfig *v5.WorkweekConfig) {
+func (u *UpdateWorkweekConfigRequest) SetWorkweekConfig(workweekConfig *v6.WorkweekConfig) {
 	u.WorkweekConfig = workweekConfig
 	u.require(updateWorkweekConfigRequestFieldWorkweekConfig)
 }

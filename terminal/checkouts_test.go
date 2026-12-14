@@ -4,7 +4,7 @@ package terminal
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -66,7 +66,7 @@ func TestSettersCreateTerminalCheckoutRequest(t *testing.T) {
 
 	t.Run("SetCheckout", func(t *testing.T) {
 		obj := &CreateTerminalCheckoutRequest{}
-		var fernTestValueCheckout *v5.TerminalCheckout
+		var fernTestValueCheckout *v6.TerminalCheckout
 		obj.SetCheckout(fernTestValueCheckout)
 		assert.Equal(t, fernTestValueCheckout, obj.Checkout)
 		assert.NotNil(t, obj.explicitFields)
@@ -110,7 +110,7 @@ func TestSettersMarkExplicitCreateTerminalCheckoutRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateTerminalCheckoutRequest{}
-		var fernTestValueCheckout *v5.TerminalCheckout
+		var fernTestValueCheckout *v6.TerminalCheckout
 
 		// Act
 		obj.SetCheckout(fernTestValueCheckout)
@@ -187,7 +187,7 @@ func TestSettersMarkExplicitGetCheckoutsRequest(t *testing.T) {
 func TestSettersSearchTerminalCheckoutsRequest(t *testing.T) {
 	t.Run("SetQuery", func(t *testing.T) {
 		obj := &SearchTerminalCheckoutsRequest{}
-		var fernTestValueQuery *v5.TerminalCheckoutQuery
+		var fernTestValueQuery *v6.TerminalCheckoutQuery
 		obj.SetQuery(fernTestValueQuery)
 		assert.Equal(t, fernTestValueQuery, obj.Query)
 		assert.NotNil(t, obj.explicitFields)
@@ -216,7 +216,7 @@ func TestSettersMarkExplicitSearchTerminalCheckoutsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &SearchTerminalCheckoutsRequest{}
-		var fernTestValueQuery *v5.TerminalCheckoutQuery
+		var fernTestValueQuery *v6.TerminalCheckoutQuery
 
 		// Act
 		obj.SetQuery(fernTestValueQuery)

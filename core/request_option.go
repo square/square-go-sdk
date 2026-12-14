@@ -61,7 +61,7 @@ func (r *RequestOptions) ToHeader() http.Header {
 			header.Set("Authorization", "Bearer "+token)
 		}
 	}
-	version := fmt.Sprintf("%v", "2026-11-18")
+	version := fmt.Sprintf("%v", "2026-12-16")
 	if envValue := os.Getenv("VERSION"); envValue != "" {
 		version = envValue
 	}
@@ -75,9 +75,9 @@ func (r *RequestOptions) ToHeader() http.Header {
 func (r *RequestOptions) cloneHeader() http.Header {
 	headers := r.HTTPHeader.Clone()
 	headers.Set("X-Fern-Language", "Go")
-	headers.Set("X-Fern-SDK-Name", "github.com/square/square-go-sdk/v5")
-	headers.Set("X-Fern-SDK-Version", "v5.1.0")
-	headers.Set("User-Agent", "github.com/square/square-go-sdk/v5/v5.1.0")
+	headers.Set("X-Fern-SDK-Name", "github.com/square/square-go-sdk/v6")
+	headers.Set("X-Fern-SDK-Version", "v6.0.0")
+	headers.Set("User-Agent", "github.com/square/square-go-sdk/v6/v6.0.0")
 	return headers
 }
 

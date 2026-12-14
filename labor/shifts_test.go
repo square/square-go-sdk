@@ -4,7 +4,7 @@ package labor
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersCreateShiftRequest(t *testing.T) {
 
 	t.Run("SetShift", func(t *testing.T) {
 		obj := &CreateShiftRequest{}
-		var fernTestValueShift *v5.Shift
+		var fernTestValueShift *v6.Shift
 		obj.SetShift(fernTestValueShift)
 		assert.Equal(t, fernTestValueShift, obj.Shift)
 		assert.NotNil(t, obj.explicitFields)
@@ -65,7 +65,7 @@ func TestSettersMarkExplicitCreateShiftRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateShiftRequest{}
-		var fernTestValueShift *v5.Shift
+		var fernTestValueShift *v6.Shift
 
 		// Act
 		obj.SetShift(fernTestValueShift)
@@ -187,7 +187,7 @@ func TestSettersMarkExplicitGetShiftsRequest(t *testing.T) {
 func TestSettersSearchShiftsRequest(t *testing.T) {
 	t.Run("SetQuery", func(t *testing.T) {
 		obj := &SearchShiftsRequest{}
-		var fernTestValueQuery *v5.ShiftQuery
+		var fernTestValueQuery *v6.ShiftQuery
 		obj.SetQuery(fernTestValueQuery)
 		assert.Equal(t, fernTestValueQuery, obj.Query)
 		assert.NotNil(t, obj.explicitFields)
@@ -216,7 +216,7 @@ func TestSettersMarkExplicitSearchShiftsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &SearchShiftsRequest{}
-		var fernTestValueQuery *v5.ShiftQuery
+		var fernTestValueQuery *v6.ShiftQuery
 
 		// Act
 		obj.SetQuery(fernTestValueQuery)
@@ -318,7 +318,7 @@ func TestSettersUpdateShiftRequest(t *testing.T) {
 
 	t.Run("SetShift", func(t *testing.T) {
 		obj := &UpdateShiftRequest{}
-		var fernTestValueShift *v5.Shift
+		var fernTestValueShift *v6.Shift
 		obj.SetShift(fernTestValueShift)
 		assert.Equal(t, fernTestValueShift, obj.Shift)
 		assert.NotNil(t, obj.explicitFields)
@@ -362,7 +362,7 @@ func TestSettersMarkExplicitUpdateShiftRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdateShiftRequest{}
-		var fernTestValueShift *v5.Shift
+		var fernTestValueShift *v6.Shift
 
 		// Act
 		obj.SetShift(fernTestValueShift)

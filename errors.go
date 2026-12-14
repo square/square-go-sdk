@@ -4,7 +4,7 @@ package square
 
 import (
 	json "encoding/json"
-	core "github.com/square/square-go-sdk/v5/core"
+	core "github.com/square/square-go-sdk/v6/core"
 )
 
 // Request could not be completed

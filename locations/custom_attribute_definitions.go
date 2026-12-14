@@ -4,8 +4,8 @@ package locations
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	v6 "github.com/square/square-go-sdk/v6"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	big "math/big"
 )
 
@@ -20,7 +20,7 @@ type CreateLocationCustomAttributeDefinitionRequest struct {
 	// definition hosted on the Square CDN. For more information, including supported values and constraints, see
 	// [Supported data types](https://developer.squareup.com/docs/devtools/customattributes/overview#supported-data-types).
 	// - `name` is required unless `visibility` is set to `VISIBILITY_HIDDEN`.
-	CustomAttributeDefinition *v5.CustomAttributeDefinition `json:"custom_attribute_definition" url:"-"`
+	CustomAttributeDefinition *v6.CustomAttributeDefinition `json:"custom_attribute_definition" url:"-"`
 	// A unique identifier for this request, used to ensure idempotency. For more information,
 	// see [Idempotency](https://developer.squareup.com/docs/build-basics/common-api-patterns/idempotency).
 	IdempotencyKey *string `json:"idempotency_key,omitempty" url:"-"`
@@ -40,7 +40,7 @@ func (c *CreateLocationCustomAttributeDefinitionRequest) require(field *big.Int)
 
 // SetCustomAttributeDefinition sets the CustomAttributeDefinition field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (c *CreateLocationCustomAttributeDefinitionRequest) SetCustomAttributeDefinition(customAttributeDefinition *v5.CustomAttributeDefinition) {
+func (c *CreateLocationCustomAttributeDefinitionRequest) SetCustomAttributeDefinition(customAttributeDefinition *v6.CustomAttributeDefinition) {
 	c.CustomAttributeDefinition = customAttributeDefinition
 	c.require(createLocationCustomAttributeDefinitionRequestFieldCustomAttributeDefinition)
 }
@@ -151,7 +151,7 @@ var (
 
 type ListCustomAttributeDefinitionsRequest struct {
 	// Filters the `CustomAttributeDefinition` results by their `visibility` values.
-	VisibilityFilter *v5.VisibilityFilter `json:"-" url:"visibility_filter,omitempty"`
+	VisibilityFilter *v6.VisibilityFilter `json:"-" url:"visibility_filter,omitempty"`
 	// The maximum number of results to return in a single paged response. This limit is advisory.
 	// The response might contain more or fewer results. The minimum value is 1 and the maximum value is 100.
 	// The default value is 20. For more information, see [Pagination](https://developer.squareup.com/docs/build-basics/common-api-patterns/pagination).
@@ -176,7 +176,7 @@ func (l *ListCustomAttributeDefinitionsRequest) require(field *big.Int) {
 
 // SetVisibilityFilter sets the VisibilityFilter field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (l *ListCustomAttributeDefinitionsRequest) SetVisibilityFilter(visibilityFilter *v5.VisibilityFilter) {
+func (l *ListCustomAttributeDefinitionsRequest) SetVisibilityFilter(visibilityFilter *v6.VisibilityFilter) {
 	l.VisibilityFilter = visibilityFilter
 	l.require(listCustomAttributeDefinitionsRequestFieldVisibilityFilter)
 }
@@ -218,7 +218,7 @@ type UpdateLocationCustomAttributeDefinitionRequest struct {
 	// To enable [optimistic concurrency](https://developer.squareup.com/docs/build-basics/common-api-patterns/optimistic-concurrency)
 	// control, specify the current version of the custom attribute definition.
 	// If this is not important for your application, `version` can be set to -1.
-	CustomAttributeDefinition *v5.CustomAttributeDefinition `json:"custom_attribute_definition" url:"-"`
+	CustomAttributeDefinition *v6.CustomAttributeDefinition `json:"custom_attribute_definition" url:"-"`
 	// A unique identifier for this request, used to ensure idempotency. For more information,
 	// see [Idempotency](https://developer.squareup.com/docs/build-basics/common-api-patterns/idempotency).
 	IdempotencyKey *string `json:"idempotency_key,omitempty" url:"-"`
@@ -245,7 +245,7 @@ func (u *UpdateLocationCustomAttributeDefinitionRequest) SetKey(key string) {
 
 // SetCustomAttributeDefinition sets the CustomAttributeDefinition field and marks it as non-optional;
 // this prevents an empty or null value for this field from being omitted during serialization.
-func (u *UpdateLocationCustomAttributeDefinitionRequest) SetCustomAttributeDefinition(customAttributeDefinition *v5.CustomAttributeDefinition) {
+func (u *UpdateLocationCustomAttributeDefinitionRequest) SetCustomAttributeDefinition(customAttributeDefinition *v6.CustomAttributeDefinition) {
 	u.CustomAttributeDefinition = customAttributeDefinition
 	u.require(updateLocationCustomAttributeDefinitionRequestFieldCustomAttributeDefinition)
 }

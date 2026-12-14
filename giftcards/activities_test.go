@@ -4,7 +4,7 @@ package giftcards
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersCreateGiftCardActivityRequest(t *testing.T) {
 
 	t.Run("SetGiftCardActivity", func(t *testing.T) {
 		obj := &CreateGiftCardActivityRequest{}
-		var fernTestValueGiftCardActivity *v5.GiftCardActivity
+		var fernTestValueGiftCardActivity *v6.GiftCardActivity
 		obj.SetGiftCardActivity(fernTestValueGiftCardActivity)
 		assert.Equal(t, fernTestValueGiftCardActivity, obj.GiftCardActivity)
 		assert.NotNil(t, obj.explicitFields)
@@ -65,7 +65,7 @@ func TestSettersMarkExplicitCreateGiftCardActivityRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateGiftCardActivityRequest{}
-		var fernTestValueGiftCardActivity *v5.GiftCardActivity
+		var fernTestValueGiftCardActivity *v6.GiftCardActivity
 
 		// Act
 		obj.SetGiftCardActivity(fernTestValueGiftCardActivity)

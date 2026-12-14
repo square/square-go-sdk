@@ -4,7 +4,7 @@ package webhooks
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -21,7 +21,7 @@ func TestSettersCreateWebhookSubscriptionRequest(t *testing.T) {
 
 	t.Run("SetSubscription", func(t *testing.T) {
 		obj := &CreateWebhookSubscriptionRequest{}
-		var fernTestValueSubscription *v5.WebhookSubscription
+		var fernTestValueSubscription *v6.WebhookSubscription
 		obj.SetSubscription(fernTestValueSubscription)
 		assert.Equal(t, fernTestValueSubscription, obj.Subscription)
 		assert.NotNil(t, obj.explicitFields)
@@ -65,7 +65,7 @@ func TestSettersMarkExplicitCreateWebhookSubscriptionRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateWebhookSubscriptionRequest{}
-		var fernTestValueSubscription *v5.WebhookSubscription
+		var fernTestValueSubscription *v6.WebhookSubscription
 
 		// Act
 		obj.SetSubscription(fernTestValueSubscription)
@@ -203,7 +203,7 @@ func TestSettersListSubscriptionsRequest(t *testing.T) {
 
 	t.Run("SetSortOrder", func(t *testing.T) {
 		obj := &ListSubscriptionsRequest{}
-		var fernTestValueSortOrder *v5.SortOrder
+		var fernTestValueSortOrder *v6.SortOrder
 		obj.SetSortOrder(fernTestValueSortOrder)
 		assert.Equal(t, fernTestValueSortOrder, obj.SortOrder)
 		assert.NotNil(t, obj.explicitFields)
@@ -286,7 +286,7 @@ func TestSettersMarkExplicitListSubscriptionsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &ListSubscriptionsRequest{}
-		var fernTestValueSortOrder *v5.SortOrder
+		var fernTestValueSortOrder *v6.SortOrder
 
 		// Act
 		obj.SetSortOrder(fernTestValueSortOrder)
@@ -441,7 +441,7 @@ func TestSettersUpdateWebhookSubscriptionRequest(t *testing.T) {
 
 	t.Run("SetSubscription", func(t *testing.T) {
 		obj := &UpdateWebhookSubscriptionRequest{}
-		var fernTestValueSubscription *v5.WebhookSubscription
+		var fernTestValueSubscription *v6.WebhookSubscription
 		obj.SetSubscription(fernTestValueSubscription)
 		assert.Equal(t, fernTestValueSubscription, obj.Subscription)
 		assert.NotNil(t, obj.explicitFields)
@@ -485,7 +485,7 @@ func TestSettersMarkExplicitUpdateWebhookSubscriptionRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpdateWebhookSubscriptionRequest{}
-		var fernTestValueSubscription *v5.WebhookSubscription
+		var fernTestValueSubscription *v6.WebhookSubscription
 
 		// Act
 		obj.SetSubscription(fernTestValueSubscription)

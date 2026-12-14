@@ -4,7 +4,7 @@ package customers
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -13,7 +13,7 @@ import (
 func TestSettersBatchUpsertCustomerCustomAttributesRequest(t *testing.T) {
 	t.Run("SetValues", func(t *testing.T) {
 		obj := &BatchUpsertCustomerCustomAttributesRequest{}
-		var fernTestValueValues map[string]*v5.BatchUpsertCustomerCustomAttributesRequestCustomerCustomAttributeUpsertRequest
+		var fernTestValueValues map[string]*v6.BatchUpsertCustomerCustomAttributesRequestCustomerCustomAttributeUpsertRequest
 		obj.SetValues(fernTestValueValues)
 		assert.Equal(t, fernTestValueValues, obj.Values)
 		assert.NotNil(t, obj.explicitFields)
@@ -26,7 +26,7 @@ func TestSettersMarkExplicitBatchUpsertCustomerCustomAttributesRequest(t *testin
 		t.Parallel()
 		// Arrange
 		obj := &BatchUpsertCustomerCustomAttributesRequest{}
-		var fernTestValueValues map[string]*v5.BatchUpsertCustomerCustomAttributesRequestCustomerCustomAttributeUpsertRequest
+		var fernTestValueValues map[string]*v6.BatchUpsertCustomerCustomAttributesRequestCustomerCustomAttributeUpsertRequest
 
 		// Act
 		obj.SetValues(fernTestValueValues)
@@ -58,7 +58,7 @@ func TestSettersMarkExplicitBatchUpsertCustomerCustomAttributesRequest(t *testin
 func TestSettersCreateCustomerCustomAttributeDefinitionRequest(t *testing.T) {
 	t.Run("SetCustomAttributeDefinition", func(t *testing.T) {
 		obj := &CreateCustomerCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
 		assert.Equal(t, fernTestValueCustomAttributeDefinition, obj.CustomAttributeDefinition)
 		assert.NotNil(t, obj.explicitFields)
@@ -79,7 +79,7 @@ func TestSettersMarkExplicitCreateCustomerCustomAttributeDefinitionRequest(t *te
 		t.Parallel()
 		// Arrange
 		obj := &CreateCustomerCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 
 		// Act
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
@@ -363,7 +363,7 @@ func TestSettersUpdateCustomerCustomAttributeDefinitionRequest(t *testing.T) {
 
 	t.Run("SetCustomAttributeDefinition", func(t *testing.T) {
 		obj := &UpdateCustomerCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
 		assert.Equal(t, fernTestValueCustomAttributeDefinition, obj.CustomAttributeDefinition)
 		assert.NotNil(t, obj.explicitFields)
@@ -415,7 +415,7 @@ func TestSettersMarkExplicitUpdateCustomerCustomAttributeDefinitionRequest(t *te
 		t.Parallel()
 		// Arrange
 		obj := &UpdateCustomerCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 
 		// Act
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)

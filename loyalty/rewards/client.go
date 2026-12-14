@@ -6,11 +6,11 @@ import (
 	context "context"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	loyalty "github.com/square/square-go-sdk/v5/loyalty"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	loyalty "github.com/square/square-go-sdk/v6/loyalty"
+	option "github.com/square/square-go-sdk/v6/option"
 )
 
 type Client struct {

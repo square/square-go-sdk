@@ -6,11 +6,11 @@ import (
 	context "context"
 	http "net/http"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	option "github.com/square/square-go-sdk/v5/option"
-	terminal "github.com/square/square-go-sdk/v5/terminal"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	option "github.com/square/square-go-sdk/v6/option"
+	terminal "github.com/square/square-go-sdk/v6/terminal"
 )
 
 type RawClient struct {
