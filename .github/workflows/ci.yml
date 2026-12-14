@@ -11,10 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Set up go
-        uses: actions/setup-go@v4
+        uses: actions/setup-go@v4.3.0
 
       - name: Compile
         run: go build ./...
@@ -22,10 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Set up go
-        uses: actions/setup-go@v4
+        uses: actions/setup-go@v4.3.0
 
       - name: Lint
         uses: golangci/golangci-lint-action@v9
@@ -35,10 +35,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Set up go
-        uses: actions/setup-go@v4
+        uses: actions/setup-go@v4.3.0
 
       - name: Setup wiremock server
         run: |
