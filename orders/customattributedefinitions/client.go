@@ -7,11 +7,11 @@ import (
 	http "net/http"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	option "github.com/square/square-go-sdk/v5/option"
-	orders "github.com/square/square-go-sdk/v5/orders"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	option "github.com/square/square-go-sdk/v6/option"
+	orders "github.com/square/square-go-sdk/v6/orders"
 )
 
 type Client struct {

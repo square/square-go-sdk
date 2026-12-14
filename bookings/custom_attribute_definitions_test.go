@@ -4,7 +4,7 @@ package bookings
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -13,7 +13,7 @@ import (
 func TestSettersCreateBookingCustomAttributeDefinitionRequest(t *testing.T) {
 	t.Run("SetCustomAttributeDefinition", func(t *testing.T) {
 		obj := &CreateBookingCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
 		assert.Equal(t, fernTestValueCustomAttributeDefinition, obj.CustomAttributeDefinition)
 		assert.NotNil(t, obj.explicitFields)
@@ -34,7 +34,7 @@ func TestSettersMarkExplicitCreateBookingCustomAttributeDefinitionRequest(t *tes
 		t.Parallel()
 		// Arrange
 		obj := &CreateBookingCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 
 		// Act
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
@@ -318,7 +318,7 @@ func TestSettersUpdateBookingCustomAttributeDefinitionRequest(t *testing.T) {
 
 	t.Run("SetCustomAttributeDefinition", func(t *testing.T) {
 		obj := &UpdateBookingCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)
 		assert.Equal(t, fernTestValueCustomAttributeDefinition, obj.CustomAttributeDefinition)
 		assert.NotNil(t, obj.explicitFields)
@@ -370,7 +370,7 @@ func TestSettersMarkExplicitUpdateBookingCustomAttributeDefinitionRequest(t *tes
 		t.Parallel()
 		// Arrange
 		obj := &UpdateBookingCustomAttributeDefinitionRequest{}
-		var fernTestValueCustomAttributeDefinition *v5.CustomAttributeDefinition
+		var fernTestValueCustomAttributeDefinition *v6.CustomAttributeDefinition
 
 		// Act
 		obj.SetCustomAttributeDefinition(fernTestValueCustomAttributeDefinition)

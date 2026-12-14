@@ -8,7 +8,7 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/square/square-go-sdk/v5/core"
+	"github.com/square/square-go-sdk/v6/core"
 )
 
 // ErrorCodes maps HTTP status codes to error constructors.

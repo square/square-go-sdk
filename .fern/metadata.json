@@ -6,10 +6,10 @@
     "packageName": "square",
     "enableWireTests": true
   },
-  "originGitCommit": "39e239e0c547b0cc76c53c79a21fe776abf0af04",
+  "originGitCommit": "18aac491b15f9fde4f06158fcf18d5f1af4f28e4",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
-  "requestedVersion": "v5.1.0",
-  "ciProvider": "github",
-  "sdkVersion": "v5.1.0"
+  "requestedVersion": "v6.0.0",
+  "ciProvider": "buildkite",
+  "sdkVersion": "v6.0.0"
 }

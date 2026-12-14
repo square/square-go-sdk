@@ -7,11 +7,11 @@ import (
 	http "net/http"
 	os "os"
 
-	square "github.com/square/square-go-sdk/v5"
-	core "github.com/square/square-go-sdk/v5/core"
-	codes "github.com/square/square-go-sdk/v5/devices/codes"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	core "github.com/square/square-go-sdk/v6/core"
+	codes "github.com/square/square-go-sdk/v6/devices/codes"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	option "github.com/square/square-go-sdk/v6/option"
 )
 
 type Client struct {
@@ -45,8 +45,13 @@ func NewClient(options *core.RequestOptions) *Client {
 	}
 }
 
-// List devices associated with the merchant. Currently, only Terminal API
-// devices are supported.
+// Lists POS devices associated with the merchant. With Square API version
+// 2026-12-16 or later, results include Android, iOS, Square Register, Square Terminal,
+// Square Handheld, Kiosk, and Solo Station devices, regardless of the running application.
+// Peripheral devices are excluded. A location filter matches a host's active application
+// session location, so hosts without a matching active application session are omitted from
+// location-filtered results. Earlier API versions return only Square Terminal
+// and Square Handheld devices running Terminal API.
 //
 // Example:
 //

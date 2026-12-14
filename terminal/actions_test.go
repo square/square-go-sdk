@@ -4,7 +4,7 @@ package terminal
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -66,7 +66,7 @@ func TestSettersCreateTerminalActionRequest(t *testing.T) {
 
 	t.Run("SetAction", func(t *testing.T) {
 		obj := &CreateTerminalActionRequest{}
-		var fernTestValueAction *v5.TerminalAction
+		var fernTestValueAction *v6.TerminalAction
 		obj.SetAction(fernTestValueAction)
 		assert.Equal(t, fernTestValueAction, obj.Action)
 		assert.NotNil(t, obj.explicitFields)
@@ -110,7 +110,7 @@ func TestSettersMarkExplicitCreateTerminalActionRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateTerminalActionRequest{}
-		var fernTestValueAction *v5.TerminalAction
+		var fernTestValueAction *v6.TerminalAction
 
 		// Act
 		obj.SetAction(fernTestValueAction)
@@ -187,7 +187,7 @@ func TestSettersMarkExplicitGetActionsRequest(t *testing.T) {
 func TestSettersSearchTerminalActionsRequest(t *testing.T) {
 	t.Run("SetQuery", func(t *testing.T) {
 		obj := &SearchTerminalActionsRequest{}
-		var fernTestValueQuery *v5.TerminalActionQuery
+		var fernTestValueQuery *v6.TerminalActionQuery
 		obj.SetQuery(fernTestValueQuery)
 		assert.Equal(t, fernTestValueQuery, obj.Query)
 		assert.NotNil(t, obj.explicitFields)
@@ -216,7 +216,7 @@ func TestSettersMarkExplicitSearchTerminalActionsRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &SearchTerminalActionsRequest{}
-		var fernTestValueQuery *v5.TerminalActionQuery
+		var fernTestValueQuery *v6.TerminalActionQuery
 
 		// Act
 		obj.SetQuery(fernTestValueQuery)

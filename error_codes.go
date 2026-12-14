@@ -3,8 +3,8 @@
 package square
 
 import (
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
 )
 
 var ErrorCodes internal.ErrorCodes = internal.ErrorCodes{

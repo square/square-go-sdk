@@ -5,10 +5,10 @@ package client
 import (
 	os "os"
 
-	core "github.com/square/square-go-sdk/v5/core"
-	internal "github.com/square/square-go-sdk/v5/internal"
-	eventtypes "github.com/square/square-go-sdk/v5/webhooks/eventtypes"
-	subscriptions "github.com/square/square-go-sdk/v5/webhooks/subscriptions"
+	core "github.com/square/square-go-sdk/v6/core"
+	internal "github.com/square/square-go-sdk/v6/internal"
+	eventtypes "github.com/square/square-go-sdk/v6/webhooks/eventtypes"
+	subscriptions "github.com/square/square-go-sdk/v6/webhooks/subscriptions"
 )
 
 type Client struct {

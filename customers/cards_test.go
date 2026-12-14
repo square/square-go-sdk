@@ -4,7 +4,7 @@ package customers
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -29,7 +29,7 @@ func TestSettersCreateCustomerCardRequest(t *testing.T) {
 
 	t.Run("SetBillingAddress", func(t *testing.T) {
 		obj := &CreateCustomerCardRequest{}
-		var fernTestValueBillingAddress *v5.Address
+		var fernTestValueBillingAddress *v6.Address
 		obj.SetBillingAddress(fernTestValueBillingAddress)
 		assert.Equal(t, fernTestValueBillingAddress, obj.BillingAddress)
 		assert.NotNil(t, obj.explicitFields)
@@ -120,7 +120,7 @@ func TestSettersMarkExplicitCreateCustomerCardRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &CreateCustomerCardRequest{}
-		var fernTestValueBillingAddress *v5.Address
+		var fernTestValueBillingAddress *v6.Address
 
 		// Act
 		obj.SetBillingAddress(fernTestValueBillingAddress)

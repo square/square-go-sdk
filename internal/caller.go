@@ -14,7 +14,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/square/square-go-sdk/v5/core"
+	"github.com/square/square-go-sdk/v6/core"
 )
 
 const (

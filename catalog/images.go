@@ -4,15 +4,15 @@ package catalog
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
-	internal "github.com/square/square-go-sdk/v5/internal"
+	v6 "github.com/square/square-go-sdk/v6"
+	internal "github.com/square/square-go-sdk/v6/internal"
 	io "io"
 	big "math/big"
 )
 
 type CreateImagesRequest struct {
 	ImageFile io.Reader                     `json:"-" url:"-"`
-	Request   *v5.CreateCatalogImageRequest `json:"request,omitempty" url:"-"`
+	Request   *v6.CreateCatalogImageRequest `json:"request,omitempty" url:"-"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -35,7 +35,7 @@ type UpdateImagesRequest struct {
 	// The ID of the `CatalogImage` object to update the encapsulated image file.
 	ImageID   string                        `json:"-" url:"-"`
 	ImageFile io.Reader                     `json:"-" url:"-"`
-	Request   *v5.UpdateCatalogImageRequest `json:"request,omitempty" url:"-"`
+	Request   *v6.UpdateCatalogImageRequest `json:"request,omitempty" url:"-"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`

@@ -4,7 +4,7 @@ package orders
 
 import (
 	json "encoding/json"
-	v5 "github.com/square/square-go-sdk/v5"
+	v6 "github.com/square/square-go-sdk/v6"
 	assert "github.com/stretchr/testify/assert"
 	require "github.com/stretchr/testify/require"
 	testing "testing"
@@ -13,7 +13,7 @@ import (
 func TestSettersBulkDeleteOrderCustomAttributesRequest(t *testing.T) {
 	t.Run("SetValues", func(t *testing.T) {
 		obj := &BulkDeleteOrderCustomAttributesRequest{}
-		var fernTestValueValues map[string]*v5.BulkDeleteOrderCustomAttributesRequestDeleteCustomAttribute
+		var fernTestValueValues map[string]*v6.BulkDeleteOrderCustomAttributesRequestDeleteCustomAttribute
 		obj.SetValues(fernTestValueValues)
 		assert.Equal(t, fernTestValueValues, obj.Values)
 		assert.NotNil(t, obj.explicitFields)
@@ -26,7 +26,7 @@ func TestSettersMarkExplicitBulkDeleteOrderCustomAttributesRequest(t *testing.T)
 		t.Parallel()
 		// Arrange
 		obj := &BulkDeleteOrderCustomAttributesRequest{}
-		var fernTestValueValues map[string]*v5.BulkDeleteOrderCustomAttributesRequestDeleteCustomAttribute
+		var fernTestValueValues map[string]*v6.BulkDeleteOrderCustomAttributesRequestDeleteCustomAttribute
 
 		// Act
 		obj.SetValues(fernTestValueValues)
@@ -58,7 +58,7 @@ func TestSettersMarkExplicitBulkDeleteOrderCustomAttributesRequest(t *testing.T)
 func TestSettersBulkUpsertOrderCustomAttributesRequest(t *testing.T) {
 	t.Run("SetValues", func(t *testing.T) {
 		obj := &BulkUpsertOrderCustomAttributesRequest{}
-		var fernTestValueValues map[string]*v5.BulkUpsertOrderCustomAttributesRequestUpsertCustomAttribute
+		var fernTestValueValues map[string]*v6.BulkUpsertOrderCustomAttributesRequestUpsertCustomAttribute
 		obj.SetValues(fernTestValueValues)
 		assert.Equal(t, fernTestValueValues, obj.Values)
 		assert.NotNil(t, obj.explicitFields)
@@ -71,7 +71,7 @@ func TestSettersMarkExplicitBulkUpsertOrderCustomAttributesRequest(t *testing.T)
 		t.Parallel()
 		// Arrange
 		obj := &BulkUpsertOrderCustomAttributesRequest{}
-		var fernTestValueValues map[string]*v5.BulkUpsertOrderCustomAttributesRequestUpsertCustomAttribute
+		var fernTestValueValues map[string]*v6.BulkUpsertOrderCustomAttributesRequestUpsertCustomAttribute
 
 		// Act
 		obj.SetValues(fernTestValueValues)
@@ -357,7 +357,7 @@ func TestSettersListCustomAttributesRequest(t *testing.T) {
 
 	t.Run("SetVisibilityFilter", func(t *testing.T) {
 		obj := &ListCustomAttributesRequest{}
-		var fernTestValueVisibilityFilter *v5.VisibilityFilter
+		var fernTestValueVisibilityFilter *v6.VisibilityFilter
 		obj.SetVisibilityFilter(fernTestValueVisibilityFilter)
 		assert.Equal(t, fernTestValueVisibilityFilter, obj.VisibilityFilter)
 		assert.NotNil(t, obj.explicitFields)
@@ -425,7 +425,7 @@ func TestSettersMarkExplicitListCustomAttributesRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &ListCustomAttributesRequest{}
-		var fernTestValueVisibilityFilter *v5.VisibilityFilter
+		var fernTestValueVisibilityFilter *v6.VisibilityFilter
 
 		// Act
 		obj.SetVisibilityFilter(fernTestValueVisibilityFilter)
@@ -566,7 +566,7 @@ func TestSettersUpsertOrderCustomAttributeRequest(t *testing.T) {
 
 	t.Run("SetCustomAttribute", func(t *testing.T) {
 		obj := &UpsertOrderCustomAttributeRequest{}
-		var fernTestValueCustomAttribute *v5.CustomAttribute
+		var fernTestValueCustomAttribute *v6.CustomAttribute
 		obj.SetCustomAttribute(fernTestValueCustomAttribute)
 		assert.Equal(t, fernTestValueCustomAttribute, obj.CustomAttribute)
 		assert.NotNil(t, obj.explicitFields)
@@ -649,7 +649,7 @@ func TestSettersMarkExplicitUpsertOrderCustomAttributeRequest(t *testing.T) {
 		t.Parallel()
 		// Arrange
 		obj := &UpsertOrderCustomAttributeRequest{}
-		var fernTestValueCustomAttribute *v5.CustomAttribute
+		var fernTestValueCustomAttribute *v6.CustomAttribute
 
 		// Act
 		obj.SetCustomAttribute(fernTestValueCustomAttribute)

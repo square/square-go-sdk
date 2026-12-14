@@ -1510,6 +1510,14 @@ func TestSettersMarkExplicitDeviceAttributes(t *testing.T) {
 }
 
 func TestSettersDeviceComponentDetailsApplicationDetails(t *testing.T) {
+	t.Run("SetApplicationType", func(t *testing.T) {
+		obj := &DeviceComponentDetailsApplicationDetails{}
+		var fernTestValueApplicationType *ApplicationType
+		obj.SetApplicationType(fernTestValueApplicationType)
+		assert.Equal(t, fernTestValueApplicationType, obj.ApplicationType)
+		assert.NotNil(t, obj.explicitFields)
+	})
+
 	t.Run("SetVersion", func(t *testing.T) {
 		obj := &DeviceComponentDetailsApplicationDetails{}
 		var fernTestValueVersion *string
@@ -1537,6 +1545,39 @@ func TestSettersDeviceComponentDetailsApplicationDetails(t *testing.T) {
 }
 
 func TestGettersDeviceComponentDetailsApplicationDetails(t *testing.T) {
+	t.Run("GetApplicationType", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &DeviceComponentDetailsApplicationDetails{}
+		var expected *ApplicationType
+		obj.ApplicationType = expected
+
+		// Act & Assert
+		assert.Equal(t, expected, obj.GetApplicationType(), "getter should return the property value")
+	})
+
+	t.Run("GetApplicationType_NilValue", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &DeviceComponentDetailsApplicationDetails{}
+		obj.ApplicationType = nil
+
+		// Act & Assert
+		assert.Nil(t, obj.GetApplicationType(), "getter should return nil when property is nil")
+	})
+
+	t.Run("GetApplicationType_NilReceiver", func(t *testing.T) {
+		t.Parallel()
+		var obj *DeviceComponentDetailsApplicationDetails
+		// Should not panic - getters should handle nil receiver gracefully
+		defer func() {
+			if r := recover(); r != nil {
+				t.Errorf("Getter panicked on nil receiver: %v", r)
+			}
+		}()
+		_ = obj.GetApplicationType() // Should return zero value
+	})
+
 	t.Run("GetVersion", func(t *testing.T) {
 		t.Parallel()
 		// Arrange
@@ -1639,6 +1680,37 @@ func TestGettersDeviceComponentDetailsApplicationDetails(t *testing.T) {
 }
 
 func TestSettersMarkExplicitDeviceComponentDetailsApplicationDetails(t *testing.T) {
+	t.Run("SetApplicationType_MarksExplicit", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &DeviceComponentDetailsApplicationDetails{}
+		var fernTestValueApplicationType *ApplicationType
+
+		// Act
+		obj.SetApplicationType(fernTestValueApplicationType)
+
+		// Assert - object with explicitly set field can be marshaled/unmarshaled
+		bytes, err := json.Marshal(obj)
+		require.NoError(t, err, "marshaling should succeed for test setup")
+
+		// This test ensures JSON marshaling and unmarshaling succeed when the field has a zero/nil value
+		// Detect if marshaled JSON is an object or primitive to use correct unmarshal target
+		if len(bytes) > 0 && bytes[0] == '{' {
+			// JSON object - unmarshal into map
+			var unmarshaled map[string]interface{}
+			err = json.Unmarshal(bytes, &unmarshaled)
+			require.NoError(t, err, "unmarshaling should succeed for test verification")
+		} else {
+			// JSON primitive (string, number, boolean, null) - unmarshal into interface{}
+			var unmarshaled interface{}
+			err = json.Unmarshal(bytes, &unmarshaled)
+			require.NoError(t, err, "unmarshaling should succeed for test verification")
+		}
+
+		// Note: This does not explicitly assert the presence of a specific JSON field
+		// It verifies that setting a field via setter allows successful JSON round-trip
+	})
+
 	t.Run("SetVersion_MarksExplicit", func(t *testing.T) {
 		t.Parallel()
 		// Arrange
@@ -4073,6 +4145,98 @@ func TestStringListDevicesResponse(t *testing.T) {
 	})
 }
 
+func TestEnumApplicationType(t *testing.T) {
+	t.Run("NewFromString_SQUARE_POS", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("SQUARE_POS")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("SQUARE_POS"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_RETAIL", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("RETAIL")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("RETAIL"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_RESTAURANT", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("RESTAURANT")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("RESTAURANT"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_INVOICES", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("INVOICES")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("INVOICES"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_APPOINTMENTS", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("APPOINTMENTS")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("APPOINTMENTS"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_KDS", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("KDS")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("KDS"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_TERMINAL_API", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("TERMINAL_API")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("TERMINAL_API"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_READER_SDK", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("READER_SDK")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("READER_SDK"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_FNB_KIOSK", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("FNB_KIOSK")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("FNB_KIOSK"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_KIOSK", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("KIOSK")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("KIOSK"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_SQUID_KIOSK", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewApplicationTypeFromString("SQUID_KIOSK")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, ApplicationType("SQUID_KIOSK"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_Invalid", func(t *testing.T) {
+		_, err := NewApplicationTypeFromString("invalid_value_that_does_not_exist")
+		assert.Error(t, err)
+	})
+
+	t.Run("Ptr", func(t *testing.T) {
+		val, err := NewApplicationTypeFromString("SQUARE_POS")
+		assert.NoError(t, err)
+		ptr := val.Ptr()
+		assert.NotNil(t, ptr)
+		assert.Equal(t, val, *ptr)
+	})
+}
+
 func TestEnumComponentComponentType(t *testing.T) {
 	t.Run("NewFromString_APPLICATION", func(t *testing.T) {
 		t.Parallel()
@@ -4138,11 +4302,46 @@ func TestEnumDeviceAttributesDeviceType(t *testing.T) {
 		assert.Equal(t, DeviceAttributesDeviceType("TERMINAL"), val, "enum value should match expected wire value")
 	})
 
+	t.Run("NewFromString_REGISTER", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewDeviceAttributesDeviceTypeFromString("REGISTER")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, DeviceAttributesDeviceType("REGISTER"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_IOS", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewDeviceAttributesDeviceTypeFromString("IOS")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, DeviceAttributesDeviceType("IOS"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_ANDROID", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewDeviceAttributesDeviceTypeFromString("ANDROID")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, DeviceAttributesDeviceType("ANDROID"), val, "enum value should match expected wire value")
+	})
+
 	t.Run("NewFromString_HANDHELD", func(t *testing.T) {
 		t.Parallel()
 		val, err := NewDeviceAttributesDeviceTypeFromString("HANDHELD")
 		assert.NoError(t, err, "valid enum value should not return error")
 		assert.Equal(t, DeviceAttributesDeviceType("HANDHELD"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_KIOSK", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewDeviceAttributesDeviceTypeFromString("KIOSK")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, DeviceAttributesDeviceType("KIOSK"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_SOLO_STATION", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewDeviceAttributesDeviceTypeFromString("SOLO_STATION")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, DeviceAttributesDeviceType("SOLO_STATION"), val, "enum value should match expected wire value")
 	})
 
 	t.Run("NewFromString_Invalid", func(t *testing.T) {

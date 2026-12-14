@@ -3,7 +3,7 @@
 package option
 
 import (
-	core "github.com/square/square-go-sdk/v5/core"
+	core "github.com/square/square-go-sdk/v6/core"
 	http "net/http"
 	url "net/url"
 )
