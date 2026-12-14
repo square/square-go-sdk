@@ -11,9 +11,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	square "github.com/square/square-go-sdk/v5"
-	"github.com/square/square-go-sdk/v5/catalog"
-	"github.com/square/square-go-sdk/v5/core"
+	square "github.com/square/square-go-sdk/v6"
+	"github.com/square/square-go-sdk/v6/catalog"
+	"github.com/square/square-go-sdk/v6/core"
 )
 
 // Catalog API integration tests.

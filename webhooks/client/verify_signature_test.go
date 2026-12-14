@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	square "github.com/square/square-go-sdk/v5"
+	square "github.com/square/square-go-sdk/v6"
 	"github.com/stretchr/testify/assert"
 )
 

@@ -3,8 +3,8 @@ package reporting
 import (
 	context "context"
 	fmt "fmt"
-	square "github.com/square/square-go-sdk/v5"
-	option "github.com/square/square-go-sdk/v5/option"
+	square "github.com/square/square-go-sdk/v6"
+	option "github.com/square/square-go-sdk/v6/option"
 	time "time"
 )
 

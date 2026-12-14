@@ -7,12 +7,12 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/square/square-go-sdk/v5/orders"
+	"github.com/square/square-go-sdk/v6/orders"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	square "github.com/square/square-go-sdk/v5"
+	square "github.com/square/square-go-sdk/v6"
 )
 
 // Orders API integration tests.
